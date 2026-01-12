@@ -1,0 +1,21 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Lock files
+composer.lock
+package-lock.json
+#bun.lockb
+
+# Build artifacts
+public-assets/dist/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Env
+.env
+.env.*
