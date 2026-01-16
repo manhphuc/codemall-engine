@@ -63,7 +63,7 @@ add_action(
 		| We initiate the plugin later
 		 */
 		if ( Codemall_Engine_Helper::check_mandatory_prerequisites() ) {
-			// We register Tamara_Checkout_WP_Plugin as a Service Provider
+			// We register Codemall_Engine_WP_Plugin as a Service Provider
 			add_action(
 				App_Const::ACTION_WP_APP_LOADED,
 				function () {
